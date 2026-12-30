@@ -91,8 +91,7 @@ All six copper layers of the rev E3 board, supply nets in colour:
 Schematic (four sheets: power, SoC, sensors, I/O). Full PDF:
 [hardware/ring/onion_ring_schematic.pdf](hardware/ring/onion_ring_schematic.pdf).
 
-In ECAD Forge you can zoom in on the [rigid-flex layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fonion_ring.kicad_pro&view=pcb) or open
-the [SoC](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fsoc.kicad_sch&view=schematic) and [sensor](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fsensors.kicad_sch&view=schematic) sheets in your browser.
+ECAD Forge · [Rigid-flex layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fonion_ring.kicad_pro&view=pcb) · [SoC schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fsoc.kicad_sch&view=schematic) · [Sensor schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Foniondas%2FOnion-Ring%2Fblob%2Fmain%2Fhardware%2Fring%2Fsensors.kicad_sch&view=schematic)
 
 ![Power schematic sheet: cell protection, thermal cut-off, PMIC and NFC charging](docs/images/schematic-power.png)
 
